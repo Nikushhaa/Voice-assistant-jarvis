@@ -1,0 +1,24 @@
+# JARVIS AI Assistant — Python Dependencies
+# ==========================================
+# Install all at once:
+#   pip install -r requirements.txt
+#
+# PyAudio may need special treatment:
+#   Windows:  pip install pipwin && pipwin install pyaudio
+#   Ubuntu:   sudo apt-get install python3-pyaudio portaudio19-dev
+#   macOS:    brew install portaudio && pip install pyaudio
+
+# ── Core (required) ───────────────────────────────────────────────────────────
+SpeechRecognition>=3.10.0   # Google speech-to-text via microphone
+pyaudio>=0.2.13             # Microphone audio backend
+pyttsx3>=2.90               # Offline text-to-speech
+
+# ── System monitoring (V5) ────────────────────────────────────────────────────
+psutil>=5.9.0               # CPU, RAM, disk, battery metrics
+
+# ── Screenshot & keyboard/mouse control (V2/V5) ───────────────────────────────
+pyautogui>=0.9.54           # Screenshot, keyboard hotkeys, mouse
+Pillow>=10.0.0              # Required by pyautogui for screenshots
+
+# ── AI Brain (V4) ────────────────────────────────────────────────────────────
+requests>=2.31.0            # HTTP client for Anthropic API

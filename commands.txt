@@ -1,0 +1,20 @@
+Here's every single intent registered in commands.py right now:
+
+🌐 Browser & Web
+SayDoes"Jarvis open Chrome" / "open browser" / "open internet"Opens Chrome"Jarvis open YouTube"Opens YouTube"Jarvis open Gmail" / "check email" / "open inbox"Opens Gmail"Jarvis open GitHub"Opens GitHub"Jarvis open Reddit"Opens Reddit"Jarvis open Netflix"Opens Netflix"Jarvis open Maps" / "directions"Opens Google Maps"Jarvis open news" / "show headlines"Opens Google News"Jarvis open ChatGPT" / "open OpenAI"Opens ChatGPT"Jarvis search for ..." / "Google ..." / "look up ..." / "find ..."Google search
+🎵 Apps
+SayDoes"Jarvis open Spotify" / "play music" / "I want to listen to music"Opens Spotify"Jarvis open VS Code" / "open code editor" / "open code"Opens VS Code"Jarvis open Notepad" / "open text editor" / "write something"Opens Notepad"Jarvis open Calculator" / "calculate" / "do math"Opens Calculator"Jarvis open Terminal" / "open PowerShell" / "open console" / "open cmd"Opens Terminal"Jarvis open Task Manager" / "show processes" / "running apps"Opens Task Manager"Jarvis open Discord"Opens Discord"Jarvis open Telegram"Opens Telegram"Jarvis open Steam" / "open games" / "gaming"Opens Steam
+💻 System Info
+SayDoes"Jarvis CPU usage" / "processor usage"CPU %"Jarvis RAM usage" / "memory usage"RAM stats"Jarvis battery" / "charging status" / "power"Battery %"Jarvis system status" / "system info" / "how are you"Full CPU+RAM+Disk+Battery"Jarvis what time is it" / "time"Current time"Jarvis what's today's date" / "what day is it"Current date
+📁 Files
+SayDoes"Jarvis open files" / "open file explorer" / "my files"Opens Explorer"Jarvis desktop files" / "what's on my desktop"Lists desktop files
+🖥️ Window & PC Control
+SayDoes"Jarvis minimize all" / "show desktop" / "hide windows"Minimizes everything"Jarvis lock screen" / "lock computer"Locks PC"Jarvis shutdown" / "turn off" / "power off"Shuts down in 30s"Jarvis restart" / "reboot"Restarts in 30s"Jarvis cancel shutdown" / "abort shutdown"Cancels pending shutdown
+📸 Screenshot
+SayDoes"Jarvis take a screenshot" / "capture screen"Saves PNG to Desktop
+⏰ Reminders
+SayDoes"Jarvis remind me in 20 minutes to ..."Sets reminder"Jarvis set a timer for 1 hour to ..."Sets reminder"Jarvis remind me in 45 seconds to ..."Sets reminder"Jarvis list reminders" / "my reminders" / "pending reminders"Lists all pending
+🎭 Session
+SayDoes"Jarvis session info" / "how long have you been running"Session uptime + turns"Jarvis clear context" / "forget everything" / "reset memory"Clears AI memory"Jarvis goodbye" / "exit" / "bye" / "stop"Shuts down JARVIS
+😂 Plugin (example)
+SayDoes"Jarvis tell me a joke" / "make me laugh" / "something funny"Tells a joke
